@@ -1,0 +1,42 @@
+[
+  {
+    "filename": "Requirement 1 (KAM)/Naukri_AnilJoshi[13y_0m].pdf",
+    "score": 60,
+    "verdict": "Reject",
+    "keyStrengths": "- Strategic Thinking: The resume mentions \"Strategic Thinking\" as one of the skills, which is a key requirement for the KAM role.\n- Multi-Selling: The resume highlights \"Multi-Selling, Target Achiever\" as a skill, which is relevant to the KAM role that involves driving large value solution sales.\n- Time Management: The resume mentions \"Time Management\" as a skill, which is essential for a KAM role that requires managing multiple accounts and stakeholders.",
+    "missingSkills": "- Cloud Expertise: The resume does not mention any specific cloud-related skills, which is a critical requirement for the KAM role that involves working with Azure Cloud, Microsoft Dynamics (ERP & CRM), and AWS Cloud.\n- Industry Knowledge: The resume does not mention any specific industry knowledge, which is essential for a KAM role that requires understanding of the Enterprise customer space and the company's portfolio of IT solutions.\n- Sales Acumen: While the resume mentions \"Multi-Selling, Target Achiever\", it does not provide any specific examples or metrics to demonstrate the candidate's sales acumen, which is critical for a KAM role.",
+    "error": ""
+  },
+  {
+    "filename": "Requirement 1 (KAM)/Naukri_RANVEERSINGHBISHT[15y_0m].docx",
+    "score": 60,
+    "verdict": "Reject",
+    "keyStrengths": "- Devising & effectuating competitive selling strategies to improve product awareness and enhance business growth (matches the job requirement of developing, driving, managing and executing a business plan for a select set of Named Accounts)\n- Reviewing and interpreting the competition (through in-depth analysis of market information) to finalise the marketing strategy and ensure profitable growth (matches the job requirement of tracking competitor activities and providing valuable inputs and new features addition for fine tuning the selling and marketing strategies)\n- Formulating strategies & reaching out to the unexplored market segments (matches the job requirement of identifying and consolidating business reach and service in each of the assigned accounts)",
+    "missingSkills": "- Experience in managing business operations which require deep understanding of critical business drivers in multiple markets and industries (the resume mentions experience in sales and marketing, but not specifically in managing business operations)\n- Key account management experience (the resume mentions building relationships with key decision makers and channel partners, but not specifically in key account management)\n- Experience with a range of IT solutions (the resume mentions experience with marketing and sales, but not specifically with IT solutions)",
+    "error": ""
+  },
+  {
+    "filename": "Requirement 1 (KAM)/Naukri_SOURABHKUMARJHA[16y_0m].pdf",
+    "score": 60,
+    "verdict": "Reject",
+    "keyStrengths": "- Strong management and analytical skills: The resume highlights the candidate's ability to monitor processes, identify improvement areas, and implement measures to maximize customer satisfaction levels, which aligns with the job description's requirement for a Key Account Manager to interface with key cross-functional stakeholders and deliver against key strategic and functional goals.\n- Effective communication skills: The candidate's experience in interacting with clients through various channels, including emails, conference calls, and face-to-face meetings, matches the job description's emphasis on effective communication with clients and top management.\n- Ability to drive business growth: The candidate's experience in charting out sales strategies and contributing to enhancing business growth and exceeding revenue targets profitably aligns with the job description's requirement for driving large value solution sales.",
+    "missingSkills": "- Technical expertise in IT solutions: The resume does not mention any specific technical expertise in IT solutions, which is a critical requirement for the Key Account Manager role.\n- Experience with specific IT products and solutions: The candidate's experience is broad, but it does not specify any experience with the specific IT products and solutions mentioned in the job description, such as Broadcom, ManageEngine, Check Point, Palo Alto, FireEye, Netapp, Palo Alto, Attivo, Nutanix, Trend Micro, NetApp, Vmware, and Veeam.\n- Proven track record of driving cross-organizational business decisions: The resume does not mention any specific examples of driving cross-organizational business decisions, which is a critical requirement for the Key Account Manager role.",
+    "error": ""
+  },
+  {
+    "filename": "Requirement 1 (KAM)/Naukri_TarunKumar[13y_0m].pdf",
+    "score": 60,
+    "verdict": "Reject",
+    "keyStrengths": "- Proven experience in driving business growth and revenue generation in the IT and AV Products domain, with 12+ years of experience in IT & Cybersecurity Domain.\n- Strong understanding of the healthcare industry, security products, and network security, which is a key requirement for the KAM role.\n- Ability to interact with multiple levels of the organization and management at different locations, which is essential for the KAM position.",
+    "missingSkills": "- Lack of specific experience in the KAM role, which is a client-facing position that requires strong sales and relationship-building skills.\n- Limited experience in developing and executing a business plan for a select set of Named Accounts, which is a key responsibility of the KAM role.\n- No mention of experience in working with specific software or technologies such as Broadcom, ManageEngine, Check Point, Palo Alto, FireEye, Netapp, Palo Alto, Attivo, Nutanix, Trend Micro, NetApp, Vmware, and Veeam, which are key products and technologies in the KAM role.",
+    "error": ""
+  },
+  {
+    "filename": "Requirement 1 (KAM)/Naukri_VarunBhardwaj[17y_0m].docx",
+    "score": 60,
+    "verdict": "Reject",
+    "keyStrengths": "- Proven ability to sell and market complex IT solutions to high-profile customers (matches the job requirement of selling IT solutions to large enterprise customers)\n- Consistent track record of exceeding sales targets (matches the job requirement of driving large value solution sales)\n- Strategic thinker with exceptional relationship-building skills (matches the job requirement of developing and managing corporate and enterprise key accounts)",
+    "missingSkills": "- Experience with leading OEMs (the job description mentions specific OEMs such as Broadcom, ManageEngine, Check Point, Palo Alto, FireEye, Netapp, Palo Alto, Attivo, Nutanix, Trend Micro, NetApp, Vmware and Veeam, but the resume does not mention any specific experience with these companies)\n- Experience with cross-functional stakeholders (the job description mentions interfacing with key cross-functional stakeholders, but the resume does not mention any specific experience in this area)\n- Experience with delivering against key strategic and functional goals (the job description mentions delivering against key strategic and functional goals, but the resume does not mention any specific experience in this area)",
+    "error": ""
+  }
+]
